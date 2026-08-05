@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 720 880" role="img" aria-labelledby="title desc">
+  <title id="title">Espaço reservado para foto profissional</title>
+  <desc id="desc">Composição abstrata em tons quentes para ser substituída por uma fotografia.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd5c9"/>
+      <stop offset="1" stop-color="#ff7858"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="720" height="880" fill="url(#bg)"/>
+  <circle cx="560" cy="190" r="205" fill="#c8f169" opacity=".92"/>
+  <path d="M-70 720C120 520 253 497 387 575s183 35 404-148v453H-70z" fill="#111318"/>
+  <circle cx="355" cy="310" r="138" fill="#f5b49f"/>
+  <path d="M238 275c21-116 193-139 241-18-39-39-72-55-126-48-47 7-80 29-115 66z" fill="#111318"/>
+  <path d="M174 691c22-165 113-250 186-250 96 0 180 105 195 250z" fill="#f2f0e9"/>
+  <path d="M279 441c16 68 132 68 153 0v97c-37 49-118 50-153 0z" fill="#f5b49f"/>
+  <path d="M286 343c22 30 102 37 151-10 3 88-23 137-75 137-53 0-79-52-76-127z" fill="#f5b49f"/>
+  <circle cx="328" cy="353" r="5" fill="#111318"/>
+  <circle cx="405" cy="353" r="5" fill="#111318"/>
+  <path d="M346 402c12 8 27 8 40 0" fill="none" stroke="#111318" stroke-width="5" stroke-linecap="round"/>
+  <path d="M171 691h386v189H171z" fill="#f2f0e9"/>
+  <text x="38" y="818" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">SUBSTITUA POR SUA FOTO</text>
+  <rect width="720" height="880" filter="url(#grain)" opacity=".7"/>
+</svg>
